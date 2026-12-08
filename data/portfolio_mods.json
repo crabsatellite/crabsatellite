@@ -19,14 +19,15 @@
     {
       "title": "ShowerCore",
       "author": "CrabMods",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "downloads": "103.3K",
+      "updated": "Dec 15, 2025",
+      "created": "Dec 15, 2025",
       "description": "Official HotBath extension: showers, bathtubs, and adorable rubber ducks with stacking buffs.",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/1659/487/256/256/639057240203990713.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/showercore",
       "categories": [
-        "Mods"
+        "Adventure and RPG",
+        "Cosmetic"
       ],
       "isOwner": true,
       "role": "Author"
@@ -34,14 +35,15 @@
     {
       "title": "LeafDecayStopper",
       "author": "CrabMods",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "downloads": "29.1K",
+      "updated": "Oct 28, 2024",
+      "created": "Oct 28, 2024",
       "description": "Dimension-based leaf decay control via commands. Perfect for landscaping and decoration.",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/1106/990/256/256/638656875759417082.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/leafdecaystopper",
       "categories": [
-        "Mods"
+        "Server Utility",
+        "Bug Fixes"
       ],
       "isOwner": true,
       "role": "Author"
@@ -51,14 +53,16 @@
     {
       "title": "Tanuki Decor",
       "author": "skyjay1",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "downloads": "1.8M",
+      "updated": "Dec 24, 2023",
+      "created": "Dec 24, 2023",
       "description": "Full port to NeoForge 1.21.1",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/922/804/256/256/638388680754044327.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/tanukidecor",
       "categories": [
-        "Mods"
+        "Cosmetic",
+        "Storage",
+        "Utility & QoL"
       ],
       "isOwner": false,
       "role": "Migration Lead",
@@ -78,14 +82,17 @@
     {
       "title": "Nomadic Tents",
       "author": "skyjay1",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "downloads": "8.2M",
+      "updated": "Dec 13, 2015",
+      "created": "Dec 13, 2015",
       "description": "Full port to NeoForge 1.21.1",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/184/32/256/256/636818851745227719.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/nomadic-tents",
       "categories": [
-        "Mods"
+        "Dimensions",
+        "Adventure and RPG",
+        "Cosmetic",
+        "Structures"
       ],
       "isOwner": false,
       "role": "Migration Lead",
@@ -120,7 +127,7 @@
     {
       "title": "Citadel",
       "author": "sbom_xela",
-      "downloads": "218.9M",
+      "downloads": "219.1M",
       "updated": "Jul 23, 2019",
       "created": "Jul 23, 2019",
       "description": "Version migration and ongoing bug fixes",
@@ -186,15 +193,18 @@
     },
     {
       "title": "Pelagic Prehistory",
-      "author": "skyjay1",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "author": "SameOldModding",
+      "downloads": "79.0K",
+      "updated": "May 25, 2023",
+      "created": "May 25, 2023",
       "description": "Full port to Forge 1.20.1",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/822/361/256/256/638205421305341178.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/pelagic-prehistory",
       "categories": [
-        "Mods"
+        "Genetics",
+        "Ores and Resources",
+        "Mobs",
+        "Food"
       ],
       "isOwner": false,
       "role": "Migration Lead",
@@ -229,7 +239,7 @@
     {
       "title": "Alex's Mobs",
       "author": "sbom_xela",
-      "downloads": "162.4M",
+      "downloads": "162.5M",
       "updated": "Dec 7, 2020",
       "created": "Dec 7, 2020",
       "description": "Full port to NeoForge 1.21.1",
@@ -364,15 +374,18 @@
     },
     {
       "title": "Extra Golems",
-      "author": "MinecraftModDevelopmentMods",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "author": "skyjay1",
+      "downloads": "9.3M",
+      "updated": "Jul 29, 2015",
+      "created": "Jul 29, 2015",
       "description": "Full port to NeoForge 1.21.1",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/186/336/256/256/636832893257126275.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/extra-golems",
       "categories": [
-        "Mods"
+        "Mobs",
+        "Adventure and RPG",
+        "Armor, Tools, and Weapons",
+        "Cosmetic"
       ],
       "isOwner": false,
       "role": "Migration Lead",
@@ -407,14 +420,16 @@
     {
       "title": "Greek Fantasy",
       "author": "skyjay1",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "downloads": "6.8M",
+      "updated": "Nov 6, 2020",
+      "created": "Nov 6, 2020",
       "description": "Full port to Forge 1.20.1",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/306/667/256/256/637385699213327088.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/greek-fantasy",
       "categories": [
-        "Mods"
+        "Adventure and RPG",
+        "Mobs",
+        "Structures"
       ],
       "isOwner": false,
       "role": "Migration Lead",
@@ -449,14 +464,17 @@
     {
       "title": "RPG Gods",
       "author": "skyjay1",
-      "downloads": "0",
-      "updated": "",
-      "created": "",
+      "downloads": "1.8M",
+      "updated": "Mar 28, 2022",
+      "created": "Mar 28, 2022",
       "description": "Full port to Forge 1.20.1",
-      "image": "",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/521/337/256/256/637840254256587523.png",
       "url": "https://www.curseforge.com/minecraft/mc-mods/rpg-gods",
       "categories": [
-        "Mods"
+        "Magic",
+        "Cosmetic",
+        "Adventure and RPG",
+        "Server Utility"
       ],
       "isOwner": false,
       "role": "Migration Lead",
@@ -474,5 +492,5 @@
       "allPRs": []
     }
   ],
-  "lastUpdated": "2026-12-07T00:23:53.196Z"
+  "lastUpdated": "2026-12-08T00:21:52.274Z"
 }
